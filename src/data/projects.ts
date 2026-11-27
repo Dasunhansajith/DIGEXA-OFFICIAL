@@ -148,6 +148,42 @@ export const PROJECTS_DATA: Project[] = [
     gallery: ['/images/projects/battle-of-greens.jpg'],
     featured: true,
   },
+  {
+    id: 'digexa-pos',
+    slug: 'digexa-pos',
+    number: '05',
+    title: 'DIGEXA CLOUD POS',
+    category: 'Cloud POS & Business Intelligence',
+    filterCategories: ['MAJOR PROJECTS', 'LIVE DASHBOARDS', 'WEB APPLICATIONS', 'E-COMMERCE'],
+    description:
+      'A full-featured cloud point-of-sale and retail workspace platform featuring live terminal checkout, real-time inventory control, executive sales analytics, and multi-staff shop management.',
+    overview:
+      'DIGEXA Cloud POS is an all-in-one cloud-native point-of-sale and business intelligence suite engineered for modern retail stores. Designed with live workspace synchronization, it unifies cashier POS terminal operations, granular stock and low-inventory threshold tracking, executive revenue reporting with CSV exports, customer management, and customizable shop branding in one responsive web platform.',
+    features: [
+      'Real-time Inventory Management with low-stock and out-of-stock threshold alerts',
+      'Executive Reports & Insights with daily sales performance, payment method analytics, and CSV export',
+      'Live Cloud POS Terminal with instant checkout and multi-register sync',
+      'Shop & System Settings supporting custom store branding, staff management, and workspace configuration',
+      'Dedicated terminal authentication with role-based access and 30-day session persistence',
+    ],
+    techStack: [
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+      'Cloud Sync',
+      'REST API',
+      'PostgreSQL',
+      'Vite',
+    ],
+    image: '/images/projects/digexa-pos.jpg',
+    gallery: [
+      '/images/projects/digexa-pos-1.jpg',
+      '/images/projects/digexa-pos-2.jpg',
+      '/images/projects/digexa-pos-3.jpg',
+      '/images/projects/digexa-pos-4.jpg',
+    ],
+    featured: true,
+  },
 ];
 
 export interface TallProject {
@@ -191,5 +227,13 @@ export const TALL_PROJECTS: TallProject[] = [
     category: 'LIVE SPORTS DASHBOARD',
     filterCategories: ['MAJOR PROJECTS', 'LIVE DASHBOARDS', 'WEB APPLICATIONS'],
     image: '/images/projects/battle-of-greens-tall.jpg',
+  },
+  {
+    id: 'digexa-pos',
+    slug: 'digexa-pos',
+    name: 'DIGEXA CLOUD POS',
+    category: 'CLOUD POS & RETAIL SUITE',
+    filterCategories: ['MAJOR PROJECTS', 'LIVE DASHBOARDS', 'WEB APPLICATIONS', 'E-COMMERCE'],
+    image: '/images/projects/digexa-pos-tall.jpg',
   },
 ];

@@ -156,6 +156,37 @@ export const ProjectDetailPage: React.FC = () => {
 
         </div>
 
+        {/* Multi-Screen Interface Gallery when multiple screenshots exist */}
+        {project.gallery && project.gallery.length > 1 && (
+          <div className="pt-6 border-t border-white/[0.08] space-y-6">
+            <div className="flex items-center gap-2.5">
+              <span
+                aria-hidden="true"
+                className="w-2 h-2 rounded-full bg-[#FF0000] shadow-[0_0_8px_rgba(255,0,0,0.8)] shrink-0"
+              />
+              <h2 className="font-mono text-xs sm:text-sm tracking-[0.22em] uppercase text-white/80 font-semibold">
+                INTERFACE PREVIEWS
+              </h2>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+              {project.gallery.map((imgSrc, idx) => (
+                <div
+                  key={imgSrc}
+                  className="overflow-hidden border border-white/[0.08] bg-[#151517] shadow-xl"
+                >
+                  <img
+                    src={imgSrc}
+                    alt={`${project.title} Screen ${idx + 1}`}
+                    loading="lazy"
+                    className="w-full h-auto block object-cover"
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
       </div>
     </article>
   );
